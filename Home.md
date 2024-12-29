@@ -12,11 +12,12 @@
 ### See graph here
 ![ingfographic4](https://github.com/user-attachments/assets/ff14b7ae-1236-464e-b687-ff8a269e1ec5)
 ## See video here
-<div align="center">
-<a href="https://https://www.youtube.com/watch?v=biocrCx5T">
-        <img src="https://https://www.img.youtube.com/vi/=biocrCx5T/0.jpg" style=width:100%;">
-<a/>
+<div align="center"> 
+	<a href="https://www.youtube.com/watch?v=biocrCx5T_k"> 
+		<img src="https://img.youtube.com/vi/biocrCx5T_k/0.jpg" style="width:100%;"> 
+	</a> 
 </div>
+
 
 
 Questions? [barreirobrendam@gmail.com](mailto:barreirobrendam@gmail.com)
